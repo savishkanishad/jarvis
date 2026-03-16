@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+memory.json
+*.txt
+*.log
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
